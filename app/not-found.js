@@ -1,6 +1,6 @@
 export default function NotFound(){
     return <main className="not-found">
-        <h1>Nyari apa mas?</h1>
-        <p>Ga ada mas... Cari lagi</p>
+        <h1>Page not found</h1>
+        <p>Page doesn't exist...</p>
     </main>
 }
